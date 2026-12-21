@@ -47,6 +47,9 @@ if color == 4:
     number = input()
     number = int(number)
 
+if number == 0:
+    print("Your fortune is:")
+    print("An exciting opportunity is coming your way!")
 if number == 1:
     print("Your fourtune is:")
     print("..you will fail you next big examination or presentation")
